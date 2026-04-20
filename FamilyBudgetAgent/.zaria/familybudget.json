@@ -1,0 +1,1 @@
+{"ConnectionString":"Server=tcp:thinkmine.database.windows.net,1433;Initial Catalog=thinkminedb;Persist Security Info=False;User ID=thinkmineadmin;Password=sa@Zaria2025;MultipleActiveResultSets=True;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;","DeployFolder":"."}

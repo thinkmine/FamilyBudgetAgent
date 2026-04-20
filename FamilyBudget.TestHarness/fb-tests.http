@@ -1,0 +1,26 @@
+
+@HOST_ROOT = http://localhost:5000
+@API_KEY = 99e7eb2f-c772-4d47-a8d2-3cacf82bbd31
+
+POST {{HOST_ROOT}}/api/trigger/events/ping
+Accept: application/json
+Content-Type: application/json
+api-key:{{API_KEY}}
+
+{
+  "data":"My name is john"
+}
+
+###
+
+POST {{HOST_ROOT}}/api/trigger/events/email
+Accept: application/json
+Content-Type: application/json
+api-key:{{API_KEY}}
+
+{
+  "messagesubject":"My name is john",
+  "messagebody":"My name is john"
+}
+
+

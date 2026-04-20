@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FamilyBudget.TestHarness/FamilyBudget.TestHarness.csproj" Id="8063ffe7-b279-4527-8181-0699a8d3a5c8" />
+  <Project Path="FamilyBudgetAgent/FamilyBudgetAgent.csproj" />
+</Solution>

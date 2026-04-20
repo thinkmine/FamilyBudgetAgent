@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>disable</Nullable>
+		<GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Compile Remove="Code\Entities\**" />
+		<EmbeddedResource Remove="Code\Entities\**" />
+		<None Remove="Code\Entities\**" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Zaria.AI" Version="2.6.2" />
+		<PackageReference Include="Zaria.AI.AspNetCore" Version="2.6.2" />
+		<PackageReference Include="Zaria.Core" Version="2.6.0" />
+		<PackageReference Include="Zaria.Data" Version="2.6.0" />
+	</ItemGroup>
+
+</Project>

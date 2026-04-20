@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "isRoot": true,
+  "tools": {
+    "zaria.data.generator": {
+      "version": "1.0.4",
+      "commands": [
+        "zaria.gen"
+      ],
+      "rollForward": false
+    }
+  }
+}

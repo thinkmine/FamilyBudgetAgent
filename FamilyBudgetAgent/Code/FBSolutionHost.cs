@@ -24,7 +24,7 @@ namespace FamilyBudgetAgent;
 
 public class FBSolutionHost : SolutionHost
 {
-    internal static string ConnectionString { get; } = "Server=tcp:thinkmine.database.windows.net,1433;Initial Catalog=thinkminedb;Persist Security Info=False;User ID=thinkmineadmin;Password=sa@Zaria2025;MultipleActiveResultSets=True;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;";
+    internal static string ConnectionString { get; } = "";
 
     public const string ProductName = "Family Budget";
 

@@ -14,10 +14,10 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Zaria.AI" Version="2.6.2" />
-		<PackageReference Include="Zaria.AI.AspNetCore" Version="2.6.2" />
-		<PackageReference Include="Zaria.Core" Version="2.6.0" />
-		<PackageReference Include="Zaria.Data" Version="2.6.0" />
+		<PackageReference Include="Zaria.AI" Version="2.6.3" />
+		<PackageReference Include="Zaria.AI.AspNetCore" Version="2.6.3" />
+		<PackageReference Include="Zaria.Core" Version="2.6.3" />
+		<PackageReference Include="Zaria.Data" Version="2.6.3" />
 	</ItemGroup>
 
 </Project>
